@@ -1,0 +1,34 @@
+{
+  "name": "dau-analyzer",
+  "version": "0.1.0",
+  "description": "Compute real DAU/WAU/MAU and a signup timeline from your own Supabase/Postgres project — no tracking SDK.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "dau-analyzer": "cli.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": "github:nometria/dau-analyzer",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "analytics",
+    "dau",
+    "wau",
+    "mau",
+    "supabase",
+    "postgrest"
+  ],
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ]
+}
